@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GlowMatch - Makeup Recommendation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Products</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+
+    <h1>GlowMatch - Makeup Recommendation</h1>
+
+    <h3>Search Products by Brand</h3>
+    <input type="text" id="brandInput" placeholder="Enter brand">
+    <button onclick="loadProducts()">Search</button>
+
+    <h3 id="highestRated"></h3>
+    <p id="message" class="message"></p>
+
+    <div id="productList"></div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

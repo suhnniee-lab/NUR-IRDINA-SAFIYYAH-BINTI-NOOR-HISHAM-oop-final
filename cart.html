@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Products</a>
+    <a href="cart.html">Cart </a>
+</nav>
+
+<h1>Your Selected Products</h1>
+
+<div id="cartList"></div>
+
+<h2 id="totalPrice"></h2>
+<p id="message"></p>
+
+<h3>Filter Products by Budget</h3>
+<input type="number" id="budgetInput" placeholder="Enter maximum budget">
+<button onclick="filterBudget()">Apply Filter</button>
+
+<script src="renderer.js"></script>
+</body>
+</html>
